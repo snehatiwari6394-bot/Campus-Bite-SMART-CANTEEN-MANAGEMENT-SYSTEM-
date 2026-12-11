@@ -1,0 +1,6 @@
+{
+  "name": "CampusBite — Smart Canteen Management System",
+  "description": "Centralized digital college canteen ordering, token tracking, inventory, penalty, and ₹1,000 spending reward platform for Students, Staff, and Administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

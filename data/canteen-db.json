@@ -1,0 +1,584 @@
+{
+  "settings": {
+    "rewardSpendingThreshold": 1000,
+    "voucherMonetaryValue": 150,
+    "collectionTimeLimitMinutes": 20,
+    "penaltyAmount": 30,
+    "autoPenaltyEnabled": true
+  },
+  "students": [
+    {
+      "id": 1,
+      "enrollmentNumber": "DEMO2026",
+      "fullName": "Aarav Sharma",
+      "mobileNumber": "9999999999",
+      "email": "aarav.sharma@college.edu",
+      "department": "B.Tech CSE (Data Science)",
+      "semester": 6,
+      "active": true,
+      "createdAt": "2026-12-04T14:09:12.409Z"
+    },
+    {
+      "id": 2,
+      "enrollmentNumber": "CS2024018",
+      "fullName": "Priya Verma",
+      "mobileNumber": "9876543210",
+      "email": "priya.verma@college.edu",
+      "department": "B.Tech CSE (Data Science)",
+      "semester": 6,
+      "active": true,
+      "createdAt": "2026-12-05T08:09:12.409Z"
+    },
+    {
+      "id": 3,
+      "enrollmentNumber": "CS2024042",
+      "fullName": "Rohan Kulkarni",
+      "mobileNumber": "9811223344",
+      "email": "rohan.k@college.edu",
+      "department": "B.Tech AI & ML",
+      "semester": 4,
+      "active": true,
+      "createdAt": "2026-12-06T14:09:12.409Z"
+    }
+  ],
+  "staff": [
+    {
+      "id": 1,
+      "username": "staff",
+      "fullName": "Rajesh Nair",
+      "mobileNumber": "9000011111",
+      "email": "staff.canteen@college.edu",
+      "designation": "Head Canteen Supervisor",
+      "active": true,
+      "createdAt": "2026-11-27T16:49:12.409Z"
+    },
+    {
+      "id": 2,
+      "username": "kitchen_staff",
+      "fullName": "Sunita Devi",
+      "mobileNumber": "9000022222",
+      "email": "sunita.kitchen@college.edu",
+      "designation": "Kitchen Lead",
+      "active": true,
+      "createdAt": "2026-11-29T02:09:12.409Z"
+    }
+  ],
+  "admins": [
+    {
+      "id": 1,
+      "username": "admin",
+      "fullName": "Dr. Vikramaditya Rao",
+      "email": "admin.canteen@college.edu",
+      "active": true
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "South Indian",
+      "description": "Crisp dosas, idlis & hot sambar",
+      "displayOrder": 1,
+      "active": true
+    },
+    {
+      "id": 2,
+      "name": "North Indian Meals",
+      "description": "Hearty curries, biryani & rice bowls",
+      "displayOrder": 2,
+      "active": true
+    },
+    {
+      "id": 3,
+      "name": "Wraps & Fast Bites",
+      "description": "Kathi rolls, samosas & quick bites",
+      "displayOrder": 3,
+      "active": true
+    },
+    {
+      "id": 4,
+      "name": "Beverages & Shakes",
+      "description": "Cold coffee, masala chai & coolers",
+      "displayOrder": 4,
+      "active": true
+    },
+    {
+      "id": 5,
+      "name": "Desserts & Combos",
+      "description": "Campus sweets and meal combos",
+      "displayOrder": 5,
+      "active": true
+    }
+  ],
+  "foodItems": [
+    {
+      "id": 1,
+      "categoryId": 1,
+      "categoryName": "South Indian",
+      "name": "Crispy Masala Dosa",
+      "description": "Golden fermented crepe stuffed with spiced potato masala, coconut chutney & steaming sambar.",
+      "price": 75,
+      "dietType": "VEG",
+      "imageUrl": "/src/assets/images/food_masala_dosa_1796994219893.jpg",
+      "prepTimeMinutes": 10,
+      "available": true,
+      "stockQuantity": 35,
+      "lowStockThreshold": 10,
+      "unit": "plates"
+    },
+    {
+      "id": 2,
+      "categoryId": 3,
+      "categoryName": "Wraps & Fast Bites",
+      "name": "Paneer Tikka Kathi Roll",
+      "description": "Char-grilled cottage cheese cubes tossed in mint chutney & bell peppers in a flaky wrap.",
+      "price": 110,
+      "dietType": "VEG",
+      "imageUrl": "/src/assets/images/food_paneer_tikka_wrap_1796994221986.jpg",
+      "prepTimeMinutes": 8,
+      "available": true,
+      "stockQuantity": 24,
+      "lowStockThreshold": 8,
+      "unit": "rolls"
+    },
+    {
+      "id": 3,
+      "categoryId": 2,
+      "categoryName": "North Indian Meals",
+      "name": "Hyderabadi Veg Dum Biryani",
+      "description": "Fragrant saffron basmati rice slow-cooked with vegetables, crispy onions, and cool cucumber raita.",
+      "price": 135,
+      "dietType": "VEG",
+      "imageUrl": "/src/assets/images/food_veg_biryani_1796994222216.jpg",
+      "prepTimeMinutes": 12,
+      "available": true,
+      "stockQuantity": 20,
+      "lowStockThreshold": 8,
+      "unit": "bowls"
+    },
+    {
+      "id": 4,
+      "categoryId": 4,
+      "categoryName": "Beverages & Shakes",
+      "name": "Classic Iced Cold Coffee",
+      "description": "Creamy frothy cold coffee blended with vanilla ice cream and dusted with dark cocoa.",
+      "price": 65,
+      "dietType": "VEG",
+      "imageUrl": "/src/assets/images/food_cold_coffee_1796994221700.jpg",
+      "prepTimeMinutes": 5,
+      "available": true,
+      "stockQuantity": 42,
+      "lowStockThreshold": 12,
+      "unit": "glasses"
+    },
+    {
+      "id": 5,
+      "categoryId": 2,
+      "categoryName": "North Indian Meals",
+      "name": "Punjabi Chole Bhature",
+      "description": "Two fluffy golden bhature served with rich spiced Amritsari chole and pickled onion rings.",
+      "price": 95,
+      "dietType": "VEG",
+      "imageUrl": "/src/assets/images/food_chole_bhature_1796994222818.jpg",
+      "prepTimeMinutes": 10,
+      "available": true,
+      "stockQuantity": 18,
+      "lowStockThreshold": 8,
+      "unit": "plates"
+    },
+    {
+      "id": 6,
+      "categoryId": 3,
+      "categoryName": "Wraps & Fast Bites",
+      "name": "Crispy Paneer Bhurji Roll",
+      "description": "Spiced crumbled paneer tossed with caramelized onions and mint chutney wrapped in warm flatbread.",
+      "price": 140,
+      "dietType": "VEG",
+      "imageUrl": "",
+      "prepTimeMinutes": 10,
+      "available": true,
+      "stockQuantity": 14,
+      "lowStockThreshold": 8,
+      "unit": "rolls"
+    },
+    {
+      "id": 7,
+      "categoryId": 3,
+      "categoryName": "Wraps & Fast Bites",
+      "name": "Punjabi Aloo Samosa (2 pcs)",
+      "description": "Crisp flaky pastry triangles stuffed with cumin-spiced potatoes, peas & tamarind chutney.",
+      "price": 35,
+      "dietType": "VEG",
+      "imageUrl": "",
+      "prepTimeMinutes": 4,
+      "available": true,
+      "stockQuantity": 50,
+      "lowStockThreshold": 15,
+      "unit": "plates"
+    },
+    {
+      "id": 8,
+      "categoryId": 4,
+      "categoryName": "Beverages & Shakes",
+      "name": "Ginger Cardamom Masala Chai",
+      "description": "Freshly brewed Assam tea simmered with crushed ginger and green cardamom.",
+      "price": 25,
+      "dietType": "VEG",
+      "imageUrl": "",
+      "prepTimeMinutes": 4,
+      "available": true,
+      "stockQuantity": 60,
+      "lowStockThreshold": 15,
+      "unit": "cups"
+    },
+    {
+      "id": 9,
+      "categoryId": 2,
+      "categoryName": "North Indian Meals",
+      "name": "Homestyle Rajma Chawal Bowl",
+      "description": "Comforting red kidney bean curry served over steamed basmati rice with kachumber salad.",
+      "price": 90,
+      "dietType": "VEG",
+      "imageUrl": "",
+      "prepTimeMinutes": 8,
+      "available": true,
+      "stockQuantity": 22,
+      "lowStockThreshold": 8,
+      "unit": "bowls"
+    },
+    {
+      "id": 10,
+      "categoryId": 5,
+      "categoryName": "Desserts & Combos",
+      "name": "Warm Gulab Jamun (2 pcs)",
+      "description": "Soft khoya dumplings soaked in rose-cardamom sugar syrup.",
+      "price": 45,
+      "dietType": "VEG",
+      "imageUrl": "",
+      "prepTimeMinutes": 3,
+      "available": false,
+      "stockQuantity": 0,
+      "lowStockThreshold": 5,
+      "unit": "plates"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "orderCode": "ORD-2026-1001",
+      "tokenNumber": "TKN-101",
+      "studentId": 1,
+      "studentName": "Aarav Sharma",
+      "studentEnrollment": "DEMO2026",
+      "studentMobile": "9999999999",
+      "subtotalAmount": 410,
+      "voucherDiscount": 0,
+      "finalAmount": 410,
+      "appliedVoucherCode": null,
+      "status": "COMPLETED",
+      "readyAt": "2026-12-08T14:09:12.409Z",
+      "collectedAt": "2026-12-08T14:19:12.409Z",
+      "rejectionReason": null,
+      "items": [
+        {
+          "id": 1,
+          "foodItemId": 3,
+          "itemNameSnapshot": "Hyderabadi Veg Dum Biryani",
+          "unitPrice": 135,
+          "quantity": 2,
+          "lineTotal": 270
+        },
+        {
+          "id": 2,
+          "foodItemId": 6,
+          "itemNameSnapshot": "Crispy Paneer Bhurji Roll",
+          "unitPrice": 140,
+          "quantity": 1,
+          "lineTotal": 140
+        }
+      ],
+      "createdAt": "2026-12-08T13:39:12.409Z",
+      "updatedAt": "2026-12-08T14:19:12.409Z"
+    },
+    {
+      "id": 2,
+      "orderCode": "ORD-2026-1002",
+      "tokenNumber": "TKN-102",
+      "studentId": 1,
+      "studentName": "Aarav Sharma",
+      "studentEnrollment": "DEMO2026",
+      "studentMobile": "9999999999",
+      "subtotalAmount": 340,
+      "voucherDiscount": 0,
+      "finalAmount": 340,
+      "appliedVoucherCode": null,
+      "status": "COMPLETED",
+      "readyAt": "2026-12-10T14:09:12.409Z",
+      "collectedAt": "2026-12-10T14:19:12.409Z",
+      "rejectionReason": null,
+      "items": [
+        {
+          "id": 3,
+          "foodItemId": 2,
+          "itemNameSnapshot": "Paneer Tikka Kathi Roll",
+          "unitPrice": 110,
+          "quantity": 2,
+          "lineTotal": 220
+        },
+        {
+          "id": 4,
+          "foodItemId": 4,
+          "itemNameSnapshot": "Classic Iced Cold Coffee",
+          "unitPrice": 65,
+          "quantity": 1,
+          "lineTotal": 65
+        },
+        {
+          "id": 5,
+          "foodItemId": 8,
+          "itemNameSnapshot": "Ginger Cardamom Masala Chai",
+          "unitPrice": 25,
+          "quantity": 2,
+          "lineTotal": 50
+        }
+      ],
+      "createdAt": "2026-12-10T13:44:12.409Z",
+      "updatedAt": "2026-12-10T14:19:12.409Z"
+    },
+    {
+      "id": 3,
+      "orderCode": "ORD-2026-1003",
+      "tokenNumber": "TKN-103",
+      "studentId": 2,
+      "studentName": "Priya Verma",
+      "studentEnrollment": "CS2024018",
+      "studentMobile": "9876543210",
+      "subtotalAmount": 245,
+      "voucherDiscount": 0,
+      "finalAmount": 245,
+      "appliedVoucherCode": null,
+      "status": "READY_FOR_COLLECTION",
+      "readyAt": "2026-12-11T13:41:12.409Z",
+      "collectedAt": null,
+      "rejectionReason": null,
+      "items": [
+        {
+          "id": 6,
+          "foodItemId": 1,
+          "itemNameSnapshot": "Crispy Masala Dosa",
+          "unitPrice": 75,
+          "quantity": 2,
+          "lineTotal": 150
+        },
+        {
+          "id": 7,
+          "foodItemId": 5,
+          "itemNameSnapshot": "Punjabi Chole Bhature",
+          "unitPrice": 95,
+          "quantity": 1,
+          "lineTotal": 95
+        }
+      ],
+      "createdAt": "2026-12-11T13:24:12.409Z",
+      "updatedAt": "2026-12-11T13:41:12.409Z"
+    },
+    {
+      "id": 4,
+      "orderCode": "ORD-2026-1004",
+      "tokenNumber": "TKN-104",
+      "studentId": 3,
+      "studentName": "Rohan Kulkarni",
+      "studentEnrollment": "CS2024042",
+      "studentMobile": "9811223344",
+      "subtotalAmount": 175,
+      "voucherDiscount": 0,
+      "finalAmount": 175,
+      "appliedVoucherCode": null,
+      "status": "PREPARING",
+      "readyAt": null,
+      "collectedAt": null,
+      "rejectionReason": null,
+      "items": [
+        {
+          "id": 8,
+          "foodItemId": 2,
+          "itemNameSnapshot": "Paneer Tikka Kathi Roll",
+          "unitPrice": 110,
+          "quantity": 1,
+          "lineTotal": 110
+        },
+        {
+          "id": 9,
+          "foodItemId": 4,
+          "itemNameSnapshot": "Classic Iced Cold Coffee",
+          "unitPrice": 65,
+          "quantity": 1,
+          "lineTotal": 65
+        }
+      ],
+      "createdAt": "2026-12-11T13:57:12.409Z",
+      "updatedAt": "2026-12-11T14:03:12.409Z"
+    }
+  ],
+  "payments": [
+    {
+      "id": 1,
+      "orderId": 1,
+      "studentId": 1,
+      "paymentMethod": "ONLINE_DEMO",
+      "amount": 410,
+      "paymentStatus": "DEMO_PAID",
+      "transactionReference": "TXN-DEMO-881001",
+      "isSimulated": true,
+      "paidAt": "2026-12-08T13:39:12.409Z",
+      "createdAt": "2026-12-08T13:39:12.409Z"
+    },
+    {
+      "id": 2,
+      "orderId": 2,
+      "studentId": 1,
+      "paymentMethod": "CASH_COUNTER",
+      "amount": 340,
+      "paymentStatus": "PAID",
+      "transactionReference": "CASH-881002",
+      "isSimulated": false,
+      "paidAt": "2026-12-10T14:19:12.409Z",
+      "createdAt": "2026-12-10T13:44:12.409Z"
+    },
+    {
+      "id": 3,
+      "orderId": 3,
+      "studentId": 2,
+      "paymentMethod": "ONLINE_DEMO",
+      "amount": 245,
+      "paymentStatus": "DEMO_PAID",
+      "transactionReference": "TXN-DEMO-881003",
+      "isSimulated": true,
+      "paidAt": "2026-12-11T13:24:12.409Z",
+      "createdAt": "2026-12-11T13:24:12.409Z"
+    },
+    {
+      "id": 4,
+      "orderId": 4,
+      "studentId": 3,
+      "paymentMethod": "CASH_COUNTER",
+      "amount": 175,
+      "paymentStatus": "PENDING",
+      "transactionReference": "CASH-881004",
+      "isSimulated": false,
+      "paidAt": null,
+      "createdAt": "2026-12-11T13:57:12.409Z"
+    }
+  ],
+  "rewards": [
+    {
+      "id": 1,
+      "studentId": 1,
+      "studentName": "Aarav Sharma",
+      "enrollmentNumber": "DEMO2026",
+      "cumulativeEligibleSpending": 750,
+      "currentCycleSpending": 750,
+      "totalVouchersUnlocked": 0,
+      "totalVouchersRedeemed": 0,
+      "lastUnlockedAt": null
+    },
+    {
+      "id": 2,
+      "studentId": 2,
+      "studentName": "Priya Verma",
+      "enrollmentNumber": "CS2024018",
+      "cumulativeEligibleSpending": 1180,
+      "currentCycleSpending": 180,
+      "totalVouchersUnlocked": 1,
+      "totalVouchersRedeemed": 0,
+      "lastUnlockedAt": "2026-12-09T14:09:12.409Z"
+    },
+    {
+      "id": 3,
+      "studentId": 3,
+      "studentName": "Rohan Kulkarni",
+      "enrollmentNumber": "CS2024042",
+      "cumulativeEligibleSpending": 420,
+      "currentCycleSpending": 420,
+      "totalVouchersUnlocked": 0,
+      "totalVouchersRedeemed": 0,
+      "lastUnlockedAt": null
+    }
+  ],
+  "vouchers": [
+    {
+      "id": 1,
+      "voucherCode": "CANTEEN-PRV2026",
+      "studentId": 2,
+      "studentName": "Priya Verma",
+      "discountValue": 150,
+      "unlockedAtSpending": 1000,
+      "status": "UNLOCKED",
+      "redeemedOrderId": null,
+      "redeemedOrderCode": null,
+      "redeemedAt": null,
+      "createdAt": "2026-12-09T14:09:12.409Z"
+    }
+  ],
+  "penalties": [],
+  "feedback": [
+    {
+      "id": 1,
+      "studentId": 1,
+      "studentName": "Aarav Sharma",
+      "studentEnrollment": "DEMO2026",
+      "orderId": 1,
+      "orderCode": "ORD-2026-1001",
+      "rating": 5,
+      "comment": "The Veg Dum Biryani was piping hot and token collection saved 15 minutes during lunch rush.",
+      "createdAt": "2026-12-08T16:09:12.409Z"
+    },
+    {
+      "id": 2,
+      "studentId": 2,
+      "studentName": "Priya Verma",
+      "studentEnrollment": "CS2024018",
+      "orderId": 3,
+      "orderCode": "ORD-2026-1003",
+      "rating": 4,
+      "comment": "Crispy Masala Dosa is always consistent and affordable between lectures.",
+      "createdAt": "2026-12-10T04:49:12.409Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "studentId": 1,
+      "title": "₹250 away from a Free Food Voucher!",
+      "message": "Your eligible cumulative spending is ₹750. Complete ₹250 more in collected orders to unlock a ₹150 free meal voucher.",
+      "notificationType": "GENERAL",
+      "isRead": false,
+      "relatedOrderId": 2,
+      "createdAt": "2026-12-10T14:19:12.409Z"
+    },
+    {
+      "id": 2,
+      "studentId": 2,
+      "title": "Free Food Voucher Unlocked: CANTEEN-PRV2026",
+      "message": "Congratulations! You crossed ₹1,000 eligible spending and unlocked a ₹150 free food voucher.",
+      "notificationType": "REWARD_UNLOCKED",
+      "isRead": false,
+      "relatedOrderId": null,
+      "createdAt": "2026-12-09T14:09:12.409Z"
+    }
+  ],
+  "nextOrderSeq": 105,
+  "passwordHashes": {
+    "students": {
+      "DEMO2026": "8eda4a23e43e01f5e29586b68154585f:6953fadc1401f7c085c8fee905b17164871a02656d1325189354ae651967d821348a12c85fa6cb681e068a62f2a951367aa3b6fb5e4055aebef7561323d3a381",
+      "CS2024018": "8eda4a23e43e01f5e29586b68154585f:6953fadc1401f7c085c8fee905b17164871a02656d1325189354ae651967d821348a12c85fa6cb681e068a62f2a951367aa3b6fb5e4055aebef7561323d3a381",
+      "CS2024042": "8eda4a23e43e01f5e29586b68154585f:6953fadc1401f7c085c8fee905b17164871a02656d1325189354ae651967d821348a12c85fa6cb681e068a62f2a951367aa3b6fb5e4055aebef7561323d3a381"
+    },
+    "staff": {
+      "staff": "e6c8207d9eb9bbba5663f82a9d7a049c:553d9641f1c5893e7c9ecbf455bb46d7f3f5920b02bfa28a8edd581374e234ab29dac0d15d44f0ffd26c3e983eb24b65caa08d5f661e65a9318a3937ccd6b8f8",
+      "kitchen_staff": "e6c8207d9eb9bbba5663f82a9d7a049c:553d9641f1c5893e7c9ecbf455bb46d7f3f5920b02bfa28a8edd581374e234ab29dac0d15d44f0ffd26c3e983eb24b65caa08d5f661e65a9318a3937ccd6b8f8"
+    },
+    "admins": {
+      "admin": "27f7cba711f0b2b4cf512d7da3be5694:268520bf52bedec3d8da7bc69b4d7b5dc37dd18757e1d24a6cecfa97362cef72454072dbaf0a0882b9b07354353109c1e68cbcd8bb994feada9061c83c91045e"
+    }
+  }
+}
